@@ -8,64 +8,164 @@
 </head>
 <body>
     <header>
-        <h1>Food Front</h1>
+        <div class="logo">FoodFront</div>
         <nav>
             <ul>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#book" class="btn">Book a Table</a></li>
             </ul>
         </nav>
     </header>
-    <section id="about">
-        <h2>About Us</h2>
-        <p>Welcome to Food Front, where we serve delicious meals with a passion for quality and taste. Our team is dedicated to bringing you the best dining experience.</p>
-        <div class="image-gallery">
-            <img src="food1.jpg" alt="Delicious Meal 1">
-            <img src="food2.jpg" alt="Delicious Meal 2">
-            <img src="food3.jpg" alt="Delicious Meal 3">
+    <section class="home" id="home">
+        <div class="home-overlay">
+            <div class="home-content">
+                <h1>Enjoy Our Delicious Meal</h1>
+                <p>Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqum amet diam et eos erat ipsum et lorem et sit, sed stet lorem sit.</p>
+                <a href="#book" class="btn">Book a Table</a>
+            </div>
         </div>
     </section>
-
-        <section id="menu">
-        <h2>Menu</h2>
-        <div class="menu-items">
-            <div class="menu-item">
-                <img src="food1.jpg" alt="Roasted Chicken">
-                <h3>Roasted Chicken</h3>
-                <p>Tender roasted chicken with herbs and vegetables. $12.99</p>
-            </div>
-            <div class="menu-item">
-                <img src="food2.jpg" alt="Mixed Vegetables">
-                <h3>Mixed Vegetables</h3>
-                <p>A colorful mix of fresh veggies with a light sauce. $8.99</p>        
-            </div>
-            <div class="menu-item">
-                <img src="food3.jpg" alt="Couscous Delight">
-                <h3>Couscous Delight</h3>
-                <p>Fluffy couscous with spices and garnishes. $9.99</p>     
+    <section class="features">
+        <div class="feature-item">
+            <img src="chef-icon.jpg" alt="Master Chefs">
+            <h3>Master Chefs</h3>
+            <p>Diam elit kasd sed elit clita ipsum justo dolor sed.</p>
+        </div>
+        <div class="feature-item">
+            <img src="food-icon.jpg" alt="Quality Food">
+            <h3>Quality Food</h3>
+            <p>Diam elit kasd sed elit clita ipsum justo dolor sed.</p>
+        </div>
+        <div class="feature-item">
+            <img src="order-icon.jpg" alt="Online Order">
+            <h3>Online Order</h3>
+            <p>Diam elit kasd sed elit clita ipsum justo dolor sed.</p>
+        </div>
+        <div class="feature-item">
+            <img src="service-icon.jpg" alt="24/7 Service">
+            <h3>24/7 Service</h3>
+            <p>Diam elit kasd sed elit clita ipsum justo dolor sed.</p>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="about-overlay">
+            <div class="about-content">
+                <h2>About Us</h2>
+                <p>Welcome to Restaurant — Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqum amet diam et eos erat ipsum et lorem et sit, sed stet lorem sit.</p>
+                <a href="#readmore" class="btn">Read More</a>
             </div>
         </div>
-        </section>
-
-        <section id="Contact">
-          <h2>Contact</h2>
-            <form>
-             <label for="name">Name:</label>
-             <input type="text" id="name" name="name" required><br>
-
-             <label for="email">Email:</label><br>
-             <input type="email" id="email" name="email" required><br>
-
-             <label for="message">Message:</label><br>
-             <textarea id="message" name="message" rows="4" required></textarea>
-
-             <button type="submit">Send </button>
-            </form>
-            <p>Contact us at: info@foodfront.com | (123) 456-7890</p>    
-        </section>
-        <footer>
-            <p>&copy; 2025 Food Front. All rights reserved. | <a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a></p>
-        </footer>
+    </section>
+    <section class="menu" id="menu">
+        <h2>Most Popular Items</h2>
+        <div class="menu-categories">
+            <a href="#breakfast" class="active">Breakfast</a>
+            <a href="#lunch">Lunch</a>
+            <a href="#dinner">Dinner</a>
+        </div>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="food1.jpg" alt="Waffle Breakfast">
+                <h3>Waffle Breakfast</h3>
+                <p class="price">$8.50</p>
+            </div>
+            <div class="menu-item">
+                <img src="food2.jpg" alt="Pancake Stack">
+                <h3>Pancake Stack</h3>
+                <p class="price">$7.00</p>
+            </div>
+            <div class="menu-item">
+                <img src="food3.jpg" alt="Omelette Plate">
+                <h3>Omelette Plate</h3>
+                <p class="price">$9.00</p>
+            </div>
+            <div class="menu-item">
+                <img src="food1.jpg" alt="Chicken Sandwich">
+                <h3>Chicken Sandwich</h3>
+                <p class="price">$10.50</p>
+            </div>
+            <div class="menu-item">
+                <img src="food2.jpg" alt="Grilled Salmon">
+                <h3>Grilled Salmon</h3>
+                <p class="price">$15.00</p>
+            </div>
+            <div class="menu-item">
+                <img src="food3.jpg" alt="Steak Dinner">
+                <h3>Steak Dinner</h3>
+                <p class="price">$18.00</p>
+            </div>
+        </div>
+    </section>
+    <section class="reservation" id="book">
+        <h2>Book a Table</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="date" required>
+            <input type="time" required>
+            <input type="number" placeholder="Number of People" min="1" required>
+            <button type="submit" class="btn">Book Now</button>
+        </form>
+    </section>
+    <section class="team" id="team">
+        <h2>Our Master Chefs</h2>
+        <div class="team-members">
+            <div class="team-member">
+                <img src="Chef-1.jpg" alt="Chef John Doe">
+                <h3>John Doe</h3>
+                <p>Head Chef</p>
+            </div>
+            <div class="team-member">
+                <img src="Chef-2.jpg" alt="Chef Jane Smith">
+                <h3>Jane Smith</h3>
+                <p>Sous Chef</p>
+            </div>
+            <div class="team-member">
+                <img src="Chef-3.jpg" alt="Chef Alex Brown">
+                <h3>Alex Brown</h3>
+                <p>Pastry Chef</p>
+            </div>
+        </div>
+    </section>
+    <section class="testimonials" id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial-cards">
+            <div class="testimonial-card">
+                <img src="Client-1.jpg" alt="Client Sarah Johnson">
+                <p class="quote">"Amazing food and excellent service! Highly recommend this place."</p>
+                <h3>Sarah Johnson</h3>
+            </div>
+            <div class="testimonial-card">
+                <img src="Client-2.jpg" alt="Client Michael Lee">
+                <p class="quote">"The best dining experience I've had in years. The chefs are incredible."</p>
+                <h3>Michael Lee</h3>
+            </div>
+            <div class="testimonial-card">
+                <img src="Client-3.jpg" alt="Client Emily Davis">
+                <p class="quote">"Great atmosphere and delicious meals. Will definitely come back!"</p>
+                <h3>Emily Davis</h3>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p>123 Food Street, Culinary City, FC 12345</p>
+                <p>Phone: (555) 123-4567</p>
+                <p>Email: info@foodfront.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <p class="footer-copyright">&copy; 2025 FoodFront. All rights reserved.</p>
+    </footer>
 </body>
 </html>
