@@ -8,19 +8,39 @@ header {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-family: "Mochiy Pop One", sans-serif;
     font-size: 24px;
-    font-weight: bold;
+    font-weight: 400;
+    color: #f4a261;
 }
 
 nav ul {
     list-style: none;
+    font-family: "Poppins", sans-serif;
+
     display: flex;
     gap: 20px;
+    align-items: center;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+}
+
+nav a:hover {
+    color: #f4a261;
 }
 
 .btn {
@@ -29,6 +49,7 @@ nav a {
     border-radius: 5px;
     text-decoration: none;
     color: white;
+    display: inline-block;
 }
 
 .btn:hover {
@@ -38,7 +59,8 @@ nav a {
 .home {
     position: relative;
     min-height: 70vh;
-    background: url('hero.jpg') no-repeat center center/cover;
+    background: url('Back-Ground.png') no-repeat center center/cover;
+    overflow-x: hidden;
 }
 
 .home-overlay {
@@ -49,25 +71,64 @@ nav a {
     height: 100%;
     background-color: rgba(26, 42, 68, 0.7);
     display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
+    justify-content: center; /* Center the content horizontally */
+    align-items: center; /* Center the content vertically */
+    padding: 0 50px;
 }
 
+.home-content {
+    display: flex;
+    justify-content: space-between; /* Changed from center */
+    align-items: center;
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 50px; /* Add padding for spacing */
+    overflow-x: hidden;
+}
+
+.text-container {
+    max-width: 650px; /* Increased from 500px */
+    text-align: left; /* Changed from center */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Changed from center */
+}
+
+
 .home-content h1 {
+    font-family: "Poppins", sans-serif;
     font-size: 48px;
+    font-weight: 700;
     margin-bottom: 20px;
 }
 
 .home-content p {
-    font-size: 18px;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px; /* Smaller text size */
     margin-bottom: 30px;
-    max-width: 600px;
-    margin-left: auto;
-    margin-right: auto;
+    color: white; /* Ensure white text */
 }
 
+.home-content .btn {
+    margin-bottom: 20px;
+    display: block;
+}
+
+.extra-image-container {
+    flex-shrink: 0; /* Prevent image from shrinking */
+    margin-left: 30px; /* Space between text and image */
+}
+
+.home-extra-img {
+    width: 400px;
+    height: auto;
+    margin-left: 30px; /* Keeps image spaced from text */
+}
+body {
+    margin: 0;
+    padding: 0;
+}
 .features {
     display: flex;
     justify-content: space-around;
