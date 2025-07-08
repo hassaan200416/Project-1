@@ -87,7 +87,7 @@ nav a:hover {
 }
 
 .text-container {
-    max-width: 650px; /* Increased from 500px */
+    max-width: 650px; 
     text-align: left; /* Changed from center */
     color: white;
     display: flex;
@@ -131,35 +131,61 @@ body {
 }
 .features {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     padding: 50px;
     background-color: #f9f9f9;
-    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 20px; /* Adds space between boxes */
+}
+.feature-item {
+    text-align: left;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 22%;
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: 1 / 1; /* Ensures a square shape */
+}
+.feature-master {
+    background-color: #f4a261;
+    color: white; /* Ensure text is readable on orange */
 }
 
-.feature-item {
-    text-align: center;
-    width: 20%;
-    min-width: 200px;
-    margin: 10px;
+.feature-item:not(.feature-master) {
+    background-color: #fff;
+    color: #1a2a44; /* Default text color for others */
 }
 
 .feature-item img {
     max-width: 50px;
     height: auto;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    margin-left: 0; /* Ensure left alignment */
+    align-self: flex-start; /* Align image to the left */
 }
-
 .feature-item h3 {
     font-size: 20px;
     margin-bottom: 10px;
-    color: #1a2a44;
+    font-weight: 700; /* Bold to match Figma */
+    font-family: "Poppins", sans-serif; /* Ensure Poppins is used */
 }
 
 .feature-item p {
     font-size: 14px;
-    color: #666;
+    line-height: 1.5;
+    color: #666; /* Match Figma description color */
+    font-family: "Poppins", sans-serif; /* Ensure Poppins is used */
 }
+
+.feature-master p {
+    color: #fff; /* White text for orange background */
+    font-family: "Poppins", sans-serif; /* Ensure Poppins is used */
+}
+
+
 
 .about {
     position: relative;
