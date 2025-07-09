@@ -218,17 +218,40 @@
     </div>
 </section>
 
-    <section class="reservation" id="book">
-        <h2>Book a Table</h2>
-        <form>
-            <input type="text" placeholder="Your Name" required>
-            <input type="email" placeholder="Your Email" required>
-            <input type="date" required>
-            <input type="time" required>
-            <input type="number" placeholder="Number of People" min="1" required>
-            <button type="submit" class="btn">Book Now</button>
-        </form>
-    </section>
+ <section class="reservation">
+  <div class="reservation-image">
+    <img src="Couple.png" alt="Reservation Image">
+  </div>
+
+  <div class="reservation-content">
+    <div class="reservation-inner">
+      <div class="reservation-header">
+        <h2 class="reservation-title">Reservation</h2>
+        <img src="Horizontal Divider.png" alt="Divider" class="divider-image">
+      </div>
+
+      <h3 class="reservation-subtitle">Book A Table Online</h3>
+
+      <form class="reservation-form">
+        <div class="form-grid">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <input type="datetime-local" required>
+          <select required>
+            <option value="1">No Of People: 1</option>
+            <option value="2">No Of People: 2</option>
+            <option value="3">No Of People: 3</option>
+            <option value="4">No Of People: 4</option>
+          </select>
+        </div>
+
+        <textarea placeholder="Special Request"></textarea>
+        <button type="submit" class="btn">Book Now</button>
+      </form>
+    </div>
+  </div>
+</section>
+
     <section class="team" id="team">
         <h2>Our Master Chefs</h2>
         <div class="team-members">

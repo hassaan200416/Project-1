@@ -1,3 +1,11 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
 header {
     display: flex;
     justify-content: space-between;
@@ -6,6 +14,7 @@ header {
     background-color: #1a2a44;
     color: white;
 }
+
 
 .logo {
     display: flex;
@@ -340,34 +349,7 @@ body {
     background-color: #e76f51;
 }
 
-@media (max-width: 768px) {
-    .about-container {
-        flex-direction: column;
-        align-items: center;
-    }
 
-    .about-images {
-        margin-right: 0;
-        margin-bottom: 30px;
-    }
-
-    .about-content {
-        text-align: center;
-        align-items: center;
-    }
-
-    .about-header {
-        justify-content: center;
-    }
-
-    .welcome-title {
-        justify-content: center;
-    }
-
-    .stats-container {
-        justify-content: center;
-    }
-}
 .menu {
     padding: 50px;
     text-align: center;
@@ -552,65 +534,120 @@ body {
     color: #1a2a44;
     margin: 0;
 }
+
+/* Reservation section */
 .reservation {
-    position: relative;
-    padding: 50px;
-    text-align: center;
-    background: url('reservation.jpg') no-repeat center center/cover;
+  display: flex;
+  width: 100%; /* Full width of the viewport */
+  min-height: 100vh;
+  overflow-x: hidden; /* Prevent horizontal overflow */
 }
 
-.reservation::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(26, 42, 68, 0.6);
-    z-index: 1;
+.reservation-image {
+  flex: 0 0 50%; /* Take exactly 50% of the container */
+  height: 100vh;
+  overflow: hidden;
 }
 
-.reservation h2 {
-    font-size: 36px;
-    margin-bottom: 20px;
-    color: #fff;
-    position: relative;
-    z-index: 2;
+.reservation-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
-.reservation form {
-    display: flex;
-    flex-direction: column;
-    max-width: 400px;
-    margin: 0 auto;
-    position: relative;
-    z-index: 2;
+.reservation-content {
+  flex: 0 0 50%; /* Take exactly 50% of the container */
+  height: 100vh;
+  padding: 0 40px; /* Adjusted padding to prevent overflow */
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box; /* Ensure padding is included in width */
 }
 
-.reservation input {
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
-    font-size: 16px;
-    background-color: rgba(255, 255, 255, 0.9);
-    color: #1a2a44;
+.reservation-inner {
+  max-width: 500px;
+  width: 100%;
 }
 
-.reservation button {
-    padding: 12px;
-    background-color: #f4a261;
-    border: none;
-    border-radius: 5px;
-    color: white;
-    font-size: 16px;
-    cursor: pointer;
-    position: relative;
-    z-index: 2;
+.reservation-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
 }
 
-.reservation button:hover {
-    background-color: #e76f51;
+.reservation-title {
+  font-family: "Pacifico", cursive;
+  font-size: 36px;
+  color: #f4a261; /* Orange color */
+  margin-right: 12px;
+  margin: 0; /* Ensure no extra margin */
+}
+
+.divider-image {
+  height: 4px;
+  width: 50px;
+  object-fit: contain; /* Ensure divider image displays correctly */
+}
+
+.reservation-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  font-weight: 800; /* Bold */
+  color: #ffffff; /* White */
+  margin-bottom: 30px;
+}
+
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif; /* Ensure Poppins for form elements */
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #1a2a44;
+  width: 100%; /* Ensure inputs don't exceed container */
+  box-sizing: border-box;
+}
+
+.reservation-form textarea {
+  resize: vertical;
+  min-height: 100px;
+  grid-column: span 2;
+}
+
+.reservation-form button {
+  padding: 15px;
+  background-color: #f4a261;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.reservation-form button:hover {
+  background-color: #e76f51;
 }
 
 .team {
