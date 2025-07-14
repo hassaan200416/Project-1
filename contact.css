@@ -1,0 +1,484 @@
+/* Global Reset and Base Styles: Ensures consistent styling and layout across all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Hero Section Styles: Creates a contact-specific banner with overlay and breadcrumb */
+.hero {
+    position: relative;
+    height: 350px;
+    background: url('Images/Back-Ground.png') no-repeat center center/cover;
+    border-bottom: 5px solid #1a2a44;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+.hero-content .breadcrumb {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #f4a261;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Contact Content Section Styles: Contains contact information and inquiry form */
+.contact-content {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #fff;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.divider {
+    width: 50px;
+    height: 2px;
+    background-color: #f4a261;
+}
+
+.section-header h3 {
+    font-family: "Pacifico", cursive;
+    font-size: 24px;
+    color: #f4a261;
+    margin: 0;
+}
+
+.contact-content h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    color: #1a2a44;
+    margin-bottom: 25px;
+}
+
+.contact-categories {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 140px;
+    margin: 0 auto 50px auto;
+}
+
+.category {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    top: 50px;
+}
+
+.contact-categories .category:nth-child(1) {
+    left: 0;
+}
+
+.contact-categories .category:nth-child(2) {
+    left: 35%;
+}
+
+.contact-categories .category:nth-child(3) {
+    right: 18%;
+}
+
+.category h4 {
+    font-family: "Pacifico", cursive;
+    font-size: 20px;
+    color: #f4a261;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.category-divider {
+    width: 50px;
+    height: 2px;
+    background-color: #f4a261;
+    margin-left: 10px;
+}
+
+.email-line {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+}
+
+.mail-icon {
+    width: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.category p {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    color: #1a2a44;
+    margin: 0;
+    display: inline;
+    vertical-align: middle;
+}
+
+.contact-section {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+.map {
+    position: relative;
+    flex: 1;
+    max-width: 50%;
+}
+
+.map img {
+    width: 100%;
+    height: auto;
+    max-height: 450px;
+}
+
+.ny-focus {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 100px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 20px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 50%;
+    min-height: 450px;
+    box-sizing: border-box;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    color: #1a2a44;
+    width: 100%;
+}
+
+.contact-form textarea {
+    height: 180px;
+    resize: vertical;
+}
+
+.contact-form .btn {
+    padding: 14px;
+    background-color: #f4a261;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+    width: 100%;
+}
+
+.contact-form .btn:hover {
+    background-color: #e76f51;
+}
+
+/* Media Queries: Adjusts layout and styling for non-desktop screen sizes */
+@media (max-width: 1024px) {
+    .hero {
+        height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .contact-content {
+        padding: 50px 0;
+    }
+
+    .section-header {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .contact-content h2 {
+        margin-bottom: 20px;
+    }
+
+    .contact-categories {
+        height: auto;
+        margin-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 20px;
+    }
+
+    .category {
+        position: static;
+        margin-bottom: 20px;
+        width: 100%;
+    }
+
+    .contact-categories .category:nth-child(1),
+    .contact-categories .category:nth-child(2),
+    .contact-categories .category:nth-child(3) {
+        left: auto;
+        right: auto;
+        top: auto;
+    }
+
+    .category h4 {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .category p {
+        font-size: 14px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .map {
+        max-width: 100%;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .map img {
+        max-height: 350px;
+    }
+
+    .ny-focus {
+        top: 5px;
+        right: 5px;
+        width: 80px;
+    }
+
+    .contact-form {
+        max-width: 100%;
+        min-height: 400px;
+        padding: 20px;
+    }
+
+    .form-row {
+        gap: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 10px;
+    }
+
+    .contact-form textarea {
+        height: 150px;
+    }
+
+    .contact-form .btn {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 250px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content .breadcrumb {
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    .contact-content {
+        padding: 40px 0;
+    }
+
+    .section-header {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .contact-content h2 {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .contact-categories {
+        padding: 0 15px;
+        margin-bottom: 30px;
+    }
+
+    .category {
+        margin-bottom: 15px;
+    }
+
+    .category h4 {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    .category p {
+        font-size: 12px;
+    }
+
+    .map img {
+        max-height: 300px;
+    }
+
+    .ny-focus {
+        width: 60px;
+    }
+
+    .contact-form {
+        min-height: 350px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .contact-form textarea {
+        height: 120px;
+    }
+
+    .contact-form .btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 200px;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .hero-content .breadcrumb {
+        font-size: 12px;
+        margin-top: 10px;
+    }
+
+    .contact-content {
+        padding: 30px 0;
+    }
+
+    .section-header {
+        gap: 8px;
+        margin-bottom: 10px;
+    }
+
+    .contact-content h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .contact-categories {
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+
+    .category {
+        margin-bottom: 10px;
+    }
+
+    .category h4 {
+        font-size: 14px;
+        margin-bottom: 5px;
+    }
+
+    .category p {
+        font-size: 10px;
+    }
+
+    .map img {
+        max-height: 250px;
+    }
+
+    .ny-focus {
+        width: 50px;
+    }
+
+    .contact-form {
+        min-height: 300px;
+        padding: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    .contact-form textarea {
+        height: 100px;
+    }
+
+    .contact-form .btn {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
