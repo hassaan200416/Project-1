@@ -16,4 +16,4 @@ Open `mainpage.html` in a browser, or serve the repository with a local static H
 
 ## Scope
 
-This is a static frontend project. The reservation and contact interfaces are not evidence of a working booking or messaging backend. No server-side application is included in this repository.
+This project focuses on frontend layout and styling. Reservation and contact sections are interface demonstrations.
